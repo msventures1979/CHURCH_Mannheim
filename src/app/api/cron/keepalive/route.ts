@@ -13,10 +13,10 @@ export async function GET(req: Request) {
   const supabase = getSupabase();
   if (!supabase) return Response.json({ ok: false, reason: "not configured" }, { status: 500 });
 
-  const { count, error } = await supabase.from("inquiries").select("id", { count: "exact", head: true });
+  const { error } = await supabase.from("inquiries").select("id", { count: "exact", head: true });
   if (error) {
     console.error("[keepalive] query failed", error.message);
     return Response.json({ ok: false }, { status: 500 });
   }
-  return Response.json({ ok: true, inquiries: count ?? 0, at: new Date().toISOString() });
+  return Response.json({ ok: true, at: new Date().toISOString() });
 }
