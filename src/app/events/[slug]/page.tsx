@@ -17,7 +17,7 @@ import {
 } from "@/content/events";
 import { getPartner } from "@/content/partners";
 import { absoluteUrl, site } from "@/content/site";
-import { breadcrumbJsonLd, JsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd, JsonLd, clampDescription } from "@/lib/seo";
 import { newsletter } from "@/content/newsletter";
 
 export const revalidate = 3600;
@@ -45,9 +45,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const title = isTicket
     ? `${series.title} — ${dateLabel}, Mannheim`
     : `${series.title} — Pop-up in der CHURCH. Mannheim`;
-  const description = isTicket
-    ? `${series.title.replace(" in der CHURCH.", "")} mit ${partner?.name ?? "unseren Partnern"} in der CHURCH. Mannheim: ${series.shortDescription}`
-    : series.shortDescription;
+  const description = clampDescription(
+    isTicket
+      ? `${series.title.replace(" in der CHURCH.", "")} mit ${partner?.name ?? "unseren Partnern"} in der CHURCH. Mannheim: ${series.shortDescription}`
+      : series.shortDescription,
+  );
   const path = `/events/${event.slug}`;
   return {
     title,

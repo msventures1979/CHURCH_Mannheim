@@ -4,7 +4,7 @@ import { site } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Impressum — CHURCH. Mannheim",
-  description: `Impressum der CHURCH. Mannheim — ${site.company.name}, ${site.address.street}, ${site.address.zip} ${site.address.city}.`,
+  description: `Impressum der CHURCH. Mannheim – Eventlocation und Coworking im Turley-Quartier. Betreiber: ${site.company.name}, ${site.address.street}, ${site.address.zip} ${site.address.city}.`,
   alternates: { canonical: "/impressum" },
 };
 

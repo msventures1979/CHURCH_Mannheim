@@ -4,7 +4,7 @@ export const coworkingPage = {
   meta: {
     title: "Coworking Mannheim – 15 Plätze in einer Kapelle von 1893 | CHURCH.",
     description:
-      "Coworking in Mannheim unter dem offenen Dachstuhl einer Kapelle von 1893: 15 feste Arbeitsplätze auf ca. 170 m² im Turley-Quartier, Highspeed-WLAN, Küche. Kuratierte Gemeinschaft.",
+      "Coworking in Mannheim in einer Kapelle von 1893: 15 feste Arbeitsplätze im Turley-Quartier, Highspeed-WLAN, Küche und eine kuratierte Gemeinschaft.",
   },
 
   hero: {

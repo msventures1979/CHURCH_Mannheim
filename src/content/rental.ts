@@ -4,7 +4,7 @@ export const rental = {
   meta: {
     title: "Eventlocation Mannheim mieten – Kapelle von 1893 | CHURCH.",
     description:
-      "Eventlocation in Mannheim mieten: Kapelle von 1893 mit 150 m², Buntglasfenstern und Designküche. Für Firmenevents, Dinner, Workshops & Feiern – ab 1.000 €/Abend.",
+      "Eventlocation in Mannheim mieten: Kapelle von 1893, 150 m², Buntglasfenster und Designküche – für Firmenevents, Dinner, Workshops & Feiern ab 1.000 €.",
   },
 
   hero: {

@@ -5,7 +5,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.church-mannheim.com",
   title: "CHURCH. | Eventlocation & Coworking in Mannheim",
   description:
-    "Eventlocation in einer Kapelle von 1893 im Turley-Quartier Mannheim: 150 m² Kirchenraum für Events, Workshops & Pop-ups – plus kuratierter Coworking-Space.",
+    "Eventlocation in einer Kapelle von 1893 im Turley-Quartier Mannheim: 150 m² Kirchenraum für Events, Workshops & Pop-ups – plus Coworking-Space.",
   ogImage: "/images/og-image.jpg",
   logo: "/icon-512.png",
 
