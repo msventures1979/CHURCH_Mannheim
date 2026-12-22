@@ -8,10 +8,14 @@ import { newsletter } from "@/content/newsletter";
 const fieldCls =
   "w-full border-b border-border bg-transparent py-3 text-foreground transition-colors focus:border-primary focus:outline-none";
 const labelCls = "mb-2 block text-sm tracking-wide text-muted-foreground";
-const { form } = coworkingPage;
+type FormTexts = typeof coworkingPage.form;
 
 // Anfrageformular für die Seite „Coworking Mannheim“ – nutzt dieselbe Server-Logik wie das Kontaktformular.
-export default function CoworkingInquiry() {
+export default function CoworkingInquiry({
+  form = coworkingPage.form,
+  interest = "Coworking-Platz",
+  idPrefix = "cw",
+}: { form?: FormTexts; interest?: string; idPrefix?: string } = {}) {
   const [state, action, pending] = useActionState<ContactState, FormData>(submitContact, { status: "idle" });
   const [startedAt, setStartedAt] = useState(0);
   const formRef = useRef<HTMLFormElement>(null);
@@ -46,36 +50,36 @@ export default function CoworkingInquiry() {
       noValidate
     >
       <input type="hidden" name="t" value={startedAt} />
-      <input type="hidden" name="interest" value="Coworking-Platz" />
+      <input type="hidden" name="interest" value={interest} />
       <div aria-hidden className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
-        <label htmlFor="cw-website">Website</label>
-        <input id="cw-website" name="website" type="text" tabIndex={-1} autoComplete="off" />
+        <label htmlFor={`${idPrefix}-website`}>Website</label>
+        <input id={`${idPrefix}-website`} name="website" type="text" tabIndex={-1} autoComplete="off" />
       </div>
 
       <div>
-        <label htmlFor="cw-name" className={labelCls}>Name *</label>
-        <input id="cw-name" name="name" required maxLength={100} autoComplete="name" className={fieldCls}
-          aria-invalid={!!state.errors?.name} aria-describedby={state.errors?.name ? "cw-err-name" : undefined} />
-        {state.errors?.name && <p id="cw-err-name" className="mt-1 text-sm text-destructive">{state.errors.name}</p>}
+        <label htmlFor={`${idPrefix}-name`} className={labelCls}>Name *</label>
+        <input id={`${idPrefix}-name`} name="name" required maxLength={100} autoComplete="name" className={fieldCls}
+          aria-invalid={!!state.errors?.name} aria-describedby={state.errors?.name ? `${idPrefix}-err-name` : undefined} />
+        {state.errors?.name && <p id={`${idPrefix}-err-name`} className="mt-1 text-sm text-destructive">{state.errors.name}</p>}
       </div>
       <div>
-        <label htmlFor="cw-email" className={labelCls}>E-Mail *</label>
-        <input id="cw-email" name="email" type="email" required maxLength={255} autoComplete="email" className={fieldCls}
-          aria-invalid={!!state.errors?.email} aria-describedby={state.errors?.email ? "cw-err-email" : undefined} />
-        {state.errors?.email && <p id="cw-err-email" className="mt-1 text-sm text-destructive">{state.errors.email}</p>}
+        <label htmlFor={`${idPrefix}-email`} className={labelCls}>E-Mail *</label>
+        <input id={`${idPrefix}-email`} name="email" type="email" required maxLength={255} autoComplete="email" className={fieldCls}
+          aria-invalid={!!state.errors?.email} aria-describedby={state.errors?.email ? `${idPrefix}-err-email` : undefined} />
+        {state.errors?.email && <p id={`${idPrefix}-err-email`} className="mt-1 text-sm text-destructive">{state.errors.email}</p>}
       </div>
       <div className="md:col-span-2">
-        <label htmlFor="cw-phone" className={labelCls}>Telefon (für Rückfragen)</label>
-        <input id="cw-phone" name="phone" type="tel" maxLength={30} autoComplete="tel" className={fieldCls} />
+        <label htmlFor={`${idPrefix}-phone`} className={labelCls}>Telefon (für Rückfragen)</label>
+        <input id={`${idPrefix}-phone`} name="phone" type="tel" maxLength={30} autoComplete="tel" className={fieldCls} />
       </div>
       <div className="md:col-span-2">
-        <label htmlFor="cw-message" className={labelCls}>{form.messageLabel}</label>
-        <textarea id="cw-message" name="message" rows={4} maxLength={1800} placeholder={form.messagePlaceholder}
+        <label htmlFor={`${idPrefix}-message`} className={labelCls}>{form.messageLabel}</label>
+        <textarea id={`${idPrefix}-message`} name="message" rows={4} maxLength={1800} placeholder={form.messagePlaceholder}
           className={`${fieldCls} resize-none placeholder:text-muted-foreground/60`} />
       </div>
 
-      <label htmlFor="cw-newsletter" className="flex cursor-pointer items-start gap-3 text-sm text-muted-foreground md:col-span-2">
-        <input id="cw-newsletter" name="newsletter" type="checkbox" className="mt-0.5 h-4 w-4 shrink-0 accent-[#c9b79c]" />
+      <label htmlFor={`${idPrefix}-newsletter`} className="flex cursor-pointer items-start gap-3 text-sm text-muted-foreground md:col-span-2">
+        <input id={`${idPrefix}-newsletter`} name="newsletter" type="checkbox" className="mt-0.5 h-4 w-4 shrink-0 accent-[#c9b79c]" />
         <span>{newsletter.contactCheckbox}</span>
       </label>
 
