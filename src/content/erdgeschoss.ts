@@ -24,7 +24,7 @@ export const erdgeschoss = {
     { value: "ca. 150 m²", label: "offener Kirchenraum" },
     { value: "1893", label: "Baujahr der Kapelle" },
     { value: "inklusive", label: "Designküche" },
-    { value: "2.000 €", label: "ca. pro Monat" },
+    { value: "2.000 €", label: "ca. netto kalt / Monat" },
   ],
 
   space: {
@@ -67,7 +67,7 @@ export const erdgeschoss = {
     headline: "Klar und einfach.",
     items: [
       { label: "Fläche", value: "ca. 150 m² im Erdgeschoss" },
-      { label: "Miete", value: "ca. 2.000 € im Monat, Designküche inklusive" },
+      { label: "Miete", value: "ca. 2.000 € netto kalt im Monat zzgl. Nebenkosten, Designküche inklusive" },
       { label: "Bezug", value: "nach Absprache, gern ab Frühjahr 2027" },
       { label: "Details", value: "besprechen wir persönlich beim Kennenlernen" },
     ],
