@@ -21,10 +21,10 @@ export const erdgeschoss = {
   },
 
   facts: [
-    { value: "ca. 150 m²", label: "offener Kirchenraum" },
-    { value: "1893", label: "Baujahr der Kapelle" },
-    { value: "inklusive", label: "Designküche" },
-    { value: "2.000 €", label: "ca. netto kalt / Monat" },
+    { value: "ca. 150 m²", label: "Kirchenraum" },
+    { value: "1893", label: "Baujahr" },
+    { value: "inkl.", label: "Designküche" },
+    { value: "2.000 €", label: "netto kalt / Monat" },
   ],
 
   space: {
