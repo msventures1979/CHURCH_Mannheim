@@ -8,6 +8,7 @@ const navLinks = [
   { label: "Coworking", href: "/coworking-mannheim" },
   { label: "Events", href: "/events" },
   { label: "Location mieten", href: "/eventlocation-mieten" },
+  { label: "Büro mieten", href: "/erdgeschoss" },
   { label: "Galerie", href: "/#galerie" },
   { label: "Kontakt", href: "/#kontakt" },
 ];
@@ -29,7 +30,7 @@ export default function Navbar() {
 
   const solid = scrolled || !isHome || open;
   const linkCls =
-    "text-sm tracking-widest uppercase text-muted-foreground hover:text-foreground transition-colors duration-300";
+    "whitespace-nowrap text-sm tracking-widest uppercase text-muted-foreground hover:text-foreground transition-colors duration-300";
 
   return (
     <header
@@ -46,7 +47,7 @@ export default function Navbar() {
           CHURCH.
         </Link>
 
-        <div className="hidden gap-8 md:flex lg:gap-10">
+        <div className="hidden gap-6 lg:flex xl:gap-10">
           {navLinks.map((l) => (
             <Link key={l.label} href={l.href} className={linkCls}>
               {l.label}
@@ -56,7 +57,7 @@ export default function Navbar() {
 
         <button
           onClick={() => setOpen((v) => !v)}
-          className="p-2 -mr-2 text-foreground md:hidden"
+          className="p-2 -mr-2 text-foreground lg:hidden"
           aria-label={open ? "Menü schließen" : "Menü öffnen"}
           aria-expanded={open}
           aria-controls="mobile-menu"
@@ -70,7 +71,7 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <div id="mobile-menu" className="flex flex-col gap-6 border-t border-border bg-background px-6 py-8 md:hidden">
+        <div id="mobile-menu" className="flex flex-col gap-6 border-t border-border bg-background px-6 py-8 lg:hidden">
           {navLinks.map((l) => (
             <Link key={l.label} href={l.href} onClick={() => setOpen(false)} className={linkCls}>
               {l.label}

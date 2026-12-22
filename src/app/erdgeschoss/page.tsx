@@ -10,7 +10,7 @@ import { erdgeschoss as e } from "@/content/erdgeschoss";
 import { actionPhotos } from "@/content/photos";
 import { site } from "@/content/site";
 
-// Mietersuche Erdgeschoss – nur gezielt verlinkt, nicht im Menü, nicht in der Sitemap.
+// Mietersuche Erdgeschoss – im Menü, aber nicht in der Sitemap (noindex).
 const path = "/erdgeschoss";
 const heroPhoto = actionPhotos[5]; // Blick durch die Tür in den Saal
 const gallery = [0, 3, 6, 9, 2, 4].map((i) => actionPhotos[i]);

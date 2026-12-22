@@ -1,5 +1,5 @@
 // Seite „Erdgeschoss“ – Büro-/Studiofläche im Kirchenraum, Mietersuche.
-// Bewusst nicht im Menü und nicht in der Sitemap (noindex): Die Seite wird nur gezielt verlinkt
+// Im Menü („Büro mieten“), aber nicht in der Sitemap (noindex): Die Seite wird gezielt verlinkt
 // (LinkedIn, Instagram, Netzwerk). Zum öffentlichen Schalten: robots in page.tsx auf index setzen.
 // Ohne Code-Kenntnisse änderbar.
 
