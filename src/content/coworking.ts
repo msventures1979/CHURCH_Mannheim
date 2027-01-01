@@ -2,21 +2,21 @@
 
 export const coworkingPage = {
   meta: {
-    title: "Coworking Mannheim – 15 Plätze in einer Kapelle von 1893 | CHURCH.",
+    title: "Coworking Mannheim – 25 Plätze in einer Kapelle von 1893 | CHURCH.",
     description:
-      "Coworking in Mannheim in einer Kapelle von 1893: 15 feste Arbeitsplätze im Turley-Quartier, Highspeed-WLAN, Küche und eine kuratierte Gemeinschaft.",
+      "Coworking in Mannheim in einer Kapelle von 1893: 25 feste Arbeitsplätze im Turley-Quartier, Highspeed-WLAN, Küche und eine kuratierte Gemeinschaft.",
   },
 
   hero: {
     eyebrow: "Coworking Mannheim",
     title: "Arbeiten unter einem Dachstuhl von 1893.",
-    text: "15 feste Arbeitsplätze im Obergeschoss der CHURCH. – unter sichtbaren Holzbalken, mit Blick ins Turley-Quartier. Für Gründer, Kreative und Macher, die konzentriert arbeiten und trotzdem nicht allein sein wollen.",
+    text: "25 feste Arbeitsplätze im Obergeschoss der CHURCH. – unter sichtbaren Holzbalken, mit Blick ins Turley-Quartier. Für Gründer, Kreative und Macher, die konzentriert arbeiten und trotzdem nicht allein sein wollen.",
     cta: "Platz anfragen",
     imageAlt: "Blick aus dem Rundbogenfenster des Coworking-Space CHURCH. ins Turley-Quartier Mannheim",
   },
 
   facts: [
-    { value: "15", label: "Arbeitsplätze" },
+    { value: "25", label: "Arbeitsplätze" },
     { value: "ca. 170 m²", label: "im Obergeschoss" },
     { value: "bis 4 m", label: "Deckenhöhe" },
     { value: "1893", label: "Baujahr der Kapelle" },
@@ -61,7 +61,7 @@ export const coworkingPage = {
   faq: [
     {
       q: "Wie viele Coworking-Plätze gibt es in der CHURCH.?",
-      a: "15 feste Arbeitsplätze auf rund 170 m² im Obergeschoss der Kapelle.",
+      a: "25 feste Arbeitsplätze auf rund 170 m² im Obergeschoss der Kapelle.",
     },
     {
       q: "Wie werde ich Mitglied?",

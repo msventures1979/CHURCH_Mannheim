@@ -15,9 +15,9 @@ export const about = {
 
 export const coworking = {
   eyebrow: "The Office — 1. OG",
-  headline: "15 Plätze. Eine Gemeinschaft.",
+  headline: "25 Plätze. Eine Gemeinschaft.",
   paragraphs: [
-    "Coworking in Mannheim, wie es sonst keiner bietet: Im Obergeschoss der Kapelle – unter dem offenen historischen Dachstuhl mit sichtbaren Holzbalken – arbeiten bis zu 15 Unternehmer an individuellen Arbeitsplätzen. Die Plätze sind voll ausgestattet: Highspeed-WLAN, Strom, ergonomische Stühle, Stauraum. Eine Gemeinschaftsküche und Sanitärräume stehen zur Verfügung.",
+    "Coworking in Mannheim, wie es sonst keiner bietet: Im Obergeschoss der Kapelle – unter dem offenen historischen Dachstuhl mit sichtbaren Holzbalken – arbeiten bis zu 25 Unternehmer an individuellen Arbeitsplätzen. Die Plätze sind voll ausgestattet: Highspeed-WLAN, Strom, ergonomische Stühle, Stauraum. Eine Gemeinschaftsküche und Sanitärräume stehen zur Verfügung.",
     "CHURCH. ist kein offener Coworking-Space. Wer hier arbeitet, wird von der bestehenden Gemeinschaft eingeladen. Wir sind Gründer, Kreative und Macher – und suchen Menschen, die zu uns passen.",
     "Der Raum: ca. 170 m², historische Dielenböden, Rundbogenfenster mit Blick ins Turley-Quartier, bis zu 4 Meter Deckenhöhe unter dem offenen Dachstuhl. Ein Ort, der Fokus und Inspiration gleichermaßen bietet.",
   ],
@@ -27,7 +27,7 @@ export const coworking = {
     "Community-kuratiert",
     "Küche & Sanitär",
     "Denkmalgeschützt",
-    "15 Plätze",
+    "25 Plätze",
   ],
   cta: "Anfrage senden",
   pageCta: "Mehr zum Coworking",
@@ -80,7 +80,7 @@ export const faq = {
     },
     {
       q: "Wie funktioniert das Coworking in der CHURCH.?",
-      a: "Im Obergeschoss gibt es 15 voll ausgestattete Arbeitsplätze auf rund 170 m² mit Highspeed-WLAN, Küche und Sanitärräumen. Die CHURCH. ist kein offener Coworking-Space: Neue Mitglieder werden von der bestehenden Gemeinschaft eingeladen. Mehr dazu auf der Seite „Coworking Mannheim“.",
+      a: "Im Obergeschoss gibt es 25 voll ausgestattete Arbeitsplätze auf rund 170 m² mit Highspeed-WLAN, Küche und Sanitärräumen. Die CHURCH. ist kein offener Coworking-Space: Neue Mitglieder werden von der bestehenden Gemeinschaft eingeladen. Mehr dazu auf der Seite „Coworking Mannheim“.",
     },
     {
       q: "Gibt es Parkplätze?",
